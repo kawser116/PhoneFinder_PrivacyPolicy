@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — Phone Finder</title>
+  <style>
+    :root {
+      --bg: #f8fafc;
+      --card: #ffffff;
+      --text: #0f172a;
+      --muted: #475569;
+      --accent: #0284c7;
+      --border: #e2e8f0;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+    }
+    .container {
+      max-width: 820px;
+      margin: 40px auto;
+      padding: 0 20px;
+    }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 36px;
+      box-shadow: 0 4px 24px rgba(15, 23, 42, 0.05);
+    }
+    h1 {
+      margin-top: 0;
+      font-size: 2rem;
+      letter-spacing: -0.02em;
+    }
+    h2 {
+      margin-top: 28px;
+      font-size: 1.2rem;
+      color: var(--accent);
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 6px;
+    }
+    p, li { color: var(--muted); }
+    strong { color: var(--text); }
+    .meta {
+      font-size: 0.92rem;
+      color: var(--muted);
+      margin-bottom: 24px;
+    }
+    .nav {
+      display: flex;
+      gap: 12px;
+      margin-bottom: 20px;
+      flex-wrap: wrap;
+    }
+    .nav a {
+      text-decoration: none;
+      color: var(--accent);
+      font-weight: 600;
+      font-size: 0.95rem;
+    }
+    code {
+      background: #f1f5f9;
+      padding: 2px 6px;
+      border-radius: 6px;
+      font-size: 0.9em;
+      color: var(--text);
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="card">
+      <div class="nav">
+        <a href="index.html">Privacy Policy</a>
+        <span>•</span>
+        <a href="delete-account.html">Account &amp; Data Deletion</a>
+      </div>
+
+      <h1>Privacy Policy for Phone Finder</h1>
+      <div class="meta">
+        <strong>Package ID:</strong> <code>com.kawserahmed.phonefinder</code><br />
+        <strong>Developer:</strong> Kawser Ahmed<br />
+        <strong>Effective Date:</strong> December 2, 2026
+      </div>
+
+      <p>
+        Phone Finder is an anti-theft, device recovery, and personal security Android application.
+        This Privacy Policy explains what data the app accesses, how it is used, how it is stored,
+        and how you can delete your account and data at any time.
+      </p>
+
+      <h2>1. Information We Collect &amp; Process</h2>
+      <ul>
+        <li>
+          <strong>Account Information:</strong> When you sign in with Email/Password or Google Sign-In,
+          Firebase Authentication processes your email address and unique user ID (<code>uid</code>)
+          to associate your registered devices with your private account.
+        </li>
+        <li>
+          <strong>Precise &amp; Background Location:</strong> When you grant location permissions
+          (<code>ACCESS_FINE_LOCATION</code>, <code>ACCESS_COARSE_LOCATION</code>, and optionally
+          <code>ACCESS_BACKGROUND_LOCATION</code>), Phone Finder collects your device's GPS/network
+          coordinates and reverse-geocoded address to display live location, save pinned locations,
+          record location history breadcrumbs, and respond to your remote <em>Get Location</em> commands
+          even when the app is in the background.
+        </li>
+        <li>
+          <strong>Device Telemetry &amp; App Instance ID:</strong> To display your registered devices,
+          Phone Finder syncs your device model name, battery level, charging state, network type,
+          and a randomly generated app-instance device identifier stored in local preferences.
+        </li>
+        <li>
+          <strong>Microphone Audio (On-Device Only):</strong> When you arm the Sound Finder
+          (Clap or Whistle detection), <code>RECORD_AUDIO</code> is used strictly in real time on your device
+          to detect acoustic patterns. Audio is <strong>never recorded, stored, or transmitted</strong> to any server.
+        </li>
+        <li>
+          <strong>Motion Sensors (On-Device Only):</strong> Accelerometer and gyroscope readings are
+          processed strictly on-device when Pocket or Motion Anti-Theft modes are armed.
+        </li>
+      </ul>
+
+      <h2>2. Special Permissions &amp; Device Features</h2>
+      <ul>
+        <li>
+          <strong>Device Administrator (<code>BIND_DEVICE_ADMIN</code>):</strong> Used only when explicitly
+          activated by you so that a remote <em>Lock</em> or <em>Lost Mode</em> command can immediately
+          lock the Android system screen behind your PIN, pattern, password, or biometric lock.
+        </li>
+        <li>
+          <strong>Foreground Service &amp; Boot Receiver:</strong> Used to keep the remote protection
+          listener active in the background and after device reboot so remote <em>Ring</em>, <em>Lock</em>,
+          <em>Unlock</em>, <em>Wipe</em>, and <em>Get Location</em> commands work reliably.
+        </li>
+        <li>
+          <strong>Notifications:</strong> Used to show persistent protection status, siren stop controls,
+          and Lost Mode callback notifications.
+        </li>
+      </ul>
+
+      <h2>3. Data Storage, Security &amp; Sharing</h2>
+      <p>
+        Your account and device recovery data are stored in <strong>Google Firebase</strong>
+        (Firebase Authentication and Cloud Firestore) under your private user path (<code>users/{uid}</code>),
+        protected by Firebase security rules so only your authenticated account can access your devices.
+      </p>
+      <p>
+        We do <strong>not</strong> sell, rent, or share your personal data with third-party advertisers,
+        analytics brokers, or unrelated third parties.
+      </p>
+
+      <h2>4. Data Retention &amp; Account Deletion</h2>
+      <p>
+        Your device records and location history remain in your account until you clear them or delete
+        your account. You can permanently delete your account and all associated cloud and local data
+        at any time:
+      </p>
+      <ul>
+        <li>
+          <strong>In the App:</strong> Open <strong>Control → Delete Account → Delete Permanently</strong>.
+        </li>
+        <li>
+          <strong>Web Instructions:</strong> See our
+          <a href="delete-account.html">Account &amp; Data Deletion page</a>.
+        </li>
+      </ul>
+
+      <h2>5. Children's Privacy</h2>
+      <p>
+        Phone Finder is not directed to children under 13, and we do not knowingly collect personal
+        information from children under 13.
+      </p>
+
+      <h2>6. Changes to This Policy</h2>
+      <p>
+        We may update this Privacy Policy from time to time. Updates will be posted on this page
+        with a revised effective date.
+      </p>
+
+      <h2>7. Contact</h2>
+      <p>
+        If you have questions about this Privacy Policy or your data, please contact the developer
+        via the repository:
+        <a href="https://github.com/kawser116/PhoneFinder_PrivacyPolicy">github.com/kawser116/PhoneFinder_PrivacyPolicy</a>.
+      </p>
+    </div>
+  </div>
+</body>
+</html>
